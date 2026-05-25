@@ -1,0 +1,67 @@
+# Customer Purchase Behavior Analysis Dashboard
+
+## Project Overview
+This project focuses on analyzing customer purchasing behavior using Python, SQL, MySQL, and Power BI.  
+The dataset contains more than 4,000 customer transaction records collected from a retail shopping platform.
+
+The project includes:
+- Data cleaning and preprocessing using Python
+- SQL-based business insight generation
+- MySQL database integration
+- Interactive dashboard development in Power BI
+
+The main objective of this project is to identify customer trends, revenue patterns, sales performance, and customer engagement behavior through data analytics and visualization.
+
+---
+
+# Problem Statement
+Retail businesses generate large amounts of customer transaction data every day.  
+Analyzing this data helps businesses understand:
+- Customer purchasing patterns
+- Revenue contribution by category
+- Customer satisfaction through review ratings
+- Sales performance across different customer groups
+- Subscription-based customer behavior
+
+This project aims to transform raw customer data into meaningful business insights using modern data analytics tools.
+
+---
+
+# Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- SQL
+- MySQL
+- Power BI
+
+---
+
+# Project Workflow
+
+## 1. Data Collection
+Collected 4,000+ customer transaction records containing:
+- Customer demographics
+- Purchase amount
+- Product categories
+- Review ratings
+- Shipping methods
+- Subscription details
+
+---
+
+## 2. Data Cleaning using Python
+Performed data preprocessing and cleaning using Pandas.
+
+### Tasks Performed
+- Removed null values
+- Filled missing ratings using mean/median
+- Corrected datatype inconsistencies
+- Handled duplicate records
+- Performed feature formatting
+
+### Libraries Used
+```python
+import pandas as pd
+import numpy as np
